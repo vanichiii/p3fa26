@@ -1,7 +1,7 @@
 // HashMap.tpp -- implementation of HashMap<V>. Included at the end of HashMap.h.
 //
-// Name:
-// SDSU ID:
+// Name: Vanessa Saldana Chavez
+// SDSU ID: 133201299
 //
 // Every function below is a stub that compiles but does nothing useful.
 // Replace each TODO with your implementation.
@@ -13,6 +13,7 @@ template <class V>
 HashMap<V>::HashMap(std::size_t initialBuckets) {
     // TODO
     (void)initialBuckets;
+    return 16;
 }
 
 template <class V>
@@ -37,6 +38,9 @@ std::optional<V> HashMap<V>::get(const std::string& key) const {
 template <class V>
 bool HashMap<V>::contains(const std::string& key) const {
     // TODO
+    if (get(key).has_value()) {
+        return true;
+    }
     (void)key;
     return false;
 }
@@ -44,6 +48,9 @@ bool HashMap<V>::contains(const std::string& key) const {
 template <class V>
 bool HashMap<V>::remove(const std::string& key) {
     // TODO
+    if (contains(key) == true) {
+        remove
+    }
     (void)key;
     return false;
 }

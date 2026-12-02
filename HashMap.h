@@ -6,8 +6,8 @@
 // std::unordered_map, std::map, or std::hash anywhere in this file or in
 // HashMap.tpp.
 //
-// Name:
-// SDSU ID:
+// Name: Vanessa Saldana Chavez
+// SDSU ID: 133201299
 //
 // RULES
 //  - Do NOT change anything in the public section. The grader compiles

@@ -8,8 +8,8 @@
 //       see the assignment handout for its definition).
 // State which one you implemented in the comment below.
 //
-// Name:
-// SDSU ID:
+// Name: Vanessa Saldana Chavez
+// SDSU ID: 133201299
 // Variant implemented (standard RB or LLRB):
 //
 // RULES

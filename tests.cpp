@@ -1,7 +1,7 @@
 // tests.cpp -- your own tests for HashMap and TreeMap.
 //
-// Name:
-// SDSU ID:
+// Name: Vanessa Saldana Chavez
+// SDSU ID: 133201299
 //
 // Build and run with sanitizers:   make test
 //

@@ -1,7 +1,7 @@
 // experiment.cpp -- measurements for Part C.
 //
-// Name:
-// SDSU ID:
+// Name: Vanessa Saldana Chavez
+// SDSU ID: 133201299
 //
 // Build:  make experiment
 // Run:    ./experiment <your SDSU ID>
@@ -117,6 +117,7 @@ int main(int argc, char* argv[]) {
         std::ofstream out("timing.csv");
         out << "structure,operation,n,median_seconds\n";  // structure is "hash" or "tree"; operation is "put" or "get"
         // TODO
+        
     }
 
     std::cout << "Wrote hash_growth.csv, hash_quality.csv, tree_height.csv, timing.csv\n";

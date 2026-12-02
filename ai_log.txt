@@ -1,0 +1,2 @@
+USE OF AI DURING THIS ASSIGNMENT:
+- Used to explain concepts for HashMap.tpp
