@@ -138,13 +138,7 @@ std::size_t HashMap<V>::bucketCount() const {
 template <class V>
 double HashMap<V>::loadFactor() const {
     // TODO
-    if (buckets_.size() == 0) {
-        return 0.0; // Avoid division by zero
-    }
     return static_cast<double>(size_) / buckets_.size();
-    if (loadFactor() > 2.0) {
-        rehash(buckets_.size() * 2); // Double the number of buckets
-    }
 }
 
 template <class V>
