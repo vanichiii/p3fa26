@@ -7,6 +7,7 @@
 //   (b) a left-leaning red-black tree (LLRB, equivalent to a 2-3 tree;
 //       see the assignment handout for its definition).
 // State which one you implemented in the comment below.
+// LEFT LEANING RED-BLACK TREE (LLRB) IMPLEMENTATION
 //
 // Name: Vanessa Saldana Chavez
 // SDSU ID: 133201299
@@ -96,7 +97,16 @@ private:
     std::size_t size_ = 0;
 
     // Add your own private members below this line.
-    Node* putHelper
+    bool isRed(Node* h) const;
+    Node* rotateLeft(Node* h);
+    Node* rotateRight(Node* h);
+    void flipColors(Node* h);
+    Node* putHelper(Node* h, const K& key, const V& value, bool& isNewKey);
+    void destroyHelper(Node* h);
+    int heightHelper(Node* h) const;
+    void keysHelper(Node* h, std::vector<K>& result) const;
+
+
 };
 
 #include "TreeMap.tpp"
