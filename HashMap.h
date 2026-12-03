@@ -101,6 +101,7 @@ private:
     void rehash(std::size_t newBucketCount);
 
     // Add your own private members below this line.
+    size_t bucketIndex(const std::string& key) const;
 };
 
 #include "HashMap.tpp"

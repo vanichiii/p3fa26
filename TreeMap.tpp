@@ -17,6 +17,12 @@ TreeMap<K, V>::~TreeMap() {
 template <std::totally_ordered K, class V>
 bool TreeMap<K, V>::put(const K& key, const V& value) {
     // TODO
+    Node* newNode = new Node(key, value);
+    if (root_ == nullptr) {
+        root_ = newNode;
+        size_++;
+        return true; // Key was newly inserted
+    }
     (void)key; (void)value;
     return false;
 }
