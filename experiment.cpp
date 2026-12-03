@@ -191,7 +191,7 @@ int main(int argc, char* argv[]) {
             hashGetTimes.push_back(timeIt([&]() {
                 volatile int sink = 0; // prevents compiler from optimizing away get()
                 for (std::size_t i = 0; i < N; ++i) {
-                    sink += hm.get(keys[i]);
+                    sink += *hm.get(keys[i]);
                 }
             }));
         }
@@ -210,7 +210,7 @@ int main(int argc, char* argv[]) {
             treeGetTimes.push_back(timeIt([&]() {
                 volatile int sink = 0;
                 for (std::size_t i = 0; i < N; ++i) {
-                    sink += tm.get(keys[i]);
+                    sink += *tm.get(keys[i]);
                 }
             }));
         }

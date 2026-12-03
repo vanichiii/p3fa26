@@ -140,7 +140,7 @@ typename TreeMap<K, V>::Node* TreeMap<K, V>::rotateRight(Node* h) {
 }
 
 template <std::totally_ordered K, class V>
-Node* TreeMap<K, V>::putHelper (Node* h, const K& key, const V& value, bool& isNewKey) {
+typename TreeMap<K, V>::Node* TreeMap<K, V>::putHelper(Node* h, const K& key, const V& value, bool& isNewKey) {
     if (h == nullptr) {
         isNewKey = true;
         return new Node{key, value, Color::Red, nullptr, nullptr};
