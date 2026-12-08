@@ -14,7 +14,6 @@ HashMap<V>::HashMap(std::size_t initialBuckets) {
     // TODO
     if (initialBuckets < 1) {
         initialBuckets = 1;
-        return; // Handle invalid initial bucket count
     }
     buckets_.resize(initialBuckets, nullptr);
     size_ = 0;

@@ -1,2 +1,8 @@
+Vanessa Saldana Chavez
+133201299
+CS 210 Section 1
 USE OF AI DURING THIS ASSIGNMENT:
 - Used to explain concepts for HashMap.tpp
+- Used to simplify Left-Leaning Red-Black Tree, how it works, etc
+- Guided me with pseudocode on how to go about writing methods in both TreeMap and HashMap
+- Assisted in understanding how different loadfactors affect memory space and time
